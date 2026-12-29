@@ -1,6 +1,6 @@
 # Prácticas MySQL
 
-Base de datos de ejemplo de un hotel.
+Base de datos de ejemplo de un hotel, hecha para practicar MySQL: habitaciones, clientes y reservas, con datos de prueba y tres consultas.
 
 ## Cómo usarla
 
